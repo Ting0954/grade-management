@@ -2,7 +2,7 @@
 
 > 2024 级软件工程 2 班　母函嫣（学号 24110741071）
 > 技术基线：JavaEE 8（javax.servlet 4.0.1 / JSP 2.3.3 / JSTL 1.2）、JDK 8、Maven 3.9、Tomcat 9、MySQL
-> 本目录汇总八次实验的**实验报告、原始截图与项目源码**。仓库根目录原有的成绩管理系统为早前上传内容，予以保留。
+> 本目录汇总八次实验的**实验报告与项目源码**；各实验运行截图已内嵌于对应 Word 报告中。仓库根目录原有的成绩管理系统为早前上传内容，予以保留。
 
 ## 一、实验报告（`JavaEE实验报告/`）
 
@@ -17,11 +17,7 @@
 | 实验七 | 双向部署确认与项目部署加固 | [实验七](JavaEE实验报告/实验七-双向部署确认与项目部署加固-实验报告.docx) |
 | 实验八 | GitHub 最终项目提交与课程总结 | [实验八](JavaEE实验报告/实验八-GitHub最终项目提交与课程总结-实验报告.docx) |
 
-## 二、截图证据（`JavaEE截图证据/`）
-
-实验一至实验七的运行截图按实验分目录存放（实验八复用实验五截图，报告内已内嵌全部配图）。
-
-## 三、项目源码（`JavaEE项目源码/`）
+## 二、项目源码（`JavaEE项目源码/`）
 
 | 目录 | 对应实验 | 说明 |
 | --- | --- | --- |
@@ -32,20 +28,20 @@
 | `实验四至八-campus-lost-found` | 实验四~八 | 本人主项目「校园失物招领系统」最终版 |
 | `实验六-partner-grade-system` | 实验六 | 搭档项目 grade-system 的本机部署副本 |
 
-## 四、本人主项目：校园失物招领系统
+## 三、本人主项目：校园失物招领系统
 
 - 独立公开仓库：<https://github.com/Ting0954/campus-lost-found>（main 分支，15 次提交）
 - 技术栈：JavaEE 8 / javax.servlet / JSP / JSTL / JDBC / MySQL 5.6 / Tomcat 9 / Maven
 - 演示账号：`admin / 123456`（管理员）、`student / 123456`（普通用户）；数据库口令以 `saltHex:hashHex` 加盐散列存储
 - 部署步骤见项目内 `README.md` 与 `DEPLOY.md`；数据库初始化脚本 `sql/init.sql`，配置模板 `config/db.properties.template`
 
-## 五、实验六搭档项目说明
+## 四、实验六搭档项目说明
 
 - 搭档仓库：<https://github.com/grade-system/grade-system>（public，JavaEE 8 基线）
 - 本机部署：MySQL 导入 `sql/init.sql`（12 用户 / 10 学生 / 60 成绩），`mvn clean package` 后将 war 部署到 Tomcat 9，上下文 `/grade-system`
 - 测试账号：教师 `teacher01 / 123456`、学生 `student01 / 123456`
 
-## 六、复现方式
+## 五、复现方式
 
 1. 安装 JDK 8、Maven、Tomcat 9、MySQL 5.6/8.0；
 2. 对各项目执行 `mvn clean package`，将 `target/*.war` 复制到 Tomcat `webapps/`；

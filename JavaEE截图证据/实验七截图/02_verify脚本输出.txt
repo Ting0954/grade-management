@@ -1,0 +1,5 @@
+[OK] WAR found: C:\Users\Ting\Desktop\Java ee\campus-lost-found\scripts\..\target\campus-lost-found.war
+[OK] Port 8080 is listening
+[OK] Health check HTTP 200: {"app":"UP","db":"UP","time":"2026-12-01 14:10:07"}
+Deploy verification finished.
+

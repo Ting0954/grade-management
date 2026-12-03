@@ -4,7 +4,6 @@
 
 - 📄 **实验报告**：[`JavaEE实验报告/`](JavaEE实验报告/) —— 实验一～实验八共 8 份 Word 报告
 - 💻 **项目源码**：[`JavaEE项目源码/`](JavaEE项目源码/) —— lab1/lab2/lab3、本人「校园失物招领系统」、实验六搭档项目部署副本
-- 📋 **实验要求**：[`JavaEE实验要求/`](JavaEE实验要求/)
 
 **本人主项目「校园失物招领系统」**：<https://github.com/Ting0954/campus-lost-found>（public，15 次提交，JavaEE 8 / Tomcat 9 / MySQL）
 

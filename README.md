@@ -1,3 +1,18 @@
+# 📚 JavaEE 课程八次实验作业（母函嫣 · 24110741071）
+
+> 2024 级软件工程 2 班 JavaEE 课程八次实验的**实验报告、原始截图与项目源码**汇总；完整索引见 **[JavaEE作业总览.md](JavaEE作业总览.md)**。
+
+- 📄 **实验报告**：[`JavaEE实验报告/`](JavaEE实验报告/) —— 实验一～实验八共 8 份 Word 报告
+- 🖼️ **截图证据**：[`JavaEE截图证据/`](JavaEE截图证据/) —— 实验一～实验七运行截图
+- 💻 **项目源码**：[`JavaEE项目源码/`](JavaEE项目源码/) —— lab1/lab2/lab3、本人「校园失物招领系统」、实验六搭档项目部署副本
+- 📋 **实验要求**：[`JavaEE实验要求/`](JavaEE实验要求/)
+
+**本人主项目「校园失物招领系统」**：<https://github.com/Ting0954/campus-lost-found>（public，15 次提交，JavaEE 8 / Tomcat 9 / MySQL）
+
+---
+
+> 以下为仓库早前上传的「班级学生成绩管理系统（Spring Boot + MyBatis + Thymeleaf）」项目说明，原文保留。
+
 # 班级学生成绩管理系统（Grade Management）
 
 一套基于 **Spring Boot + MyBatis + MySQL + Thymeleaf** 的 Java EE 课程作业系统，支持教师录入成绩、学生查询、统计分析、图表可视化、CSV 批量导入导出、成绩预警与补考管理。
